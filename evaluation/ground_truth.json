@@ -1,0 +1,22 @@
+{
+  "NT-1": {
+    "relevant_ids": ["T-1001"],
+    "resolution_ids": [],
+    "expected_status": "RELATED_MATCH"
+  },
+  "NT-2": {
+    "relevant_ids": ["T-1201"],
+    "resolution_ids": ["T-1201"],
+    "expected_status": "STRONG_MATCH"
+  },
+  "NT-3": {
+    "relevant_ids": ["T-1303"],
+    "resolution_ids": ["T-1303"],
+    "expected_status": "STRONG_MATCH"
+  },
+  "NT-4": {
+    "relevant_ids": [],
+    "resolution_ids": [],
+    "expected_status": "INSUFFICIENT_MATCH"
+  }
+}

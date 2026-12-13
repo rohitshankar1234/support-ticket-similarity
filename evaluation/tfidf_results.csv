@@ -1,0 +1,13 @@
+incoming_ticket,rank,matched_ticket,subject,category,score
+NT-1,1,T-1001,Unable to log in after password reset,auth,0.5544
+NT-1,2,T-1403,Scheduled weekly report email stopped arriving,export,0.2011
+NT-1,3,T-1004,Account locked after multiple failed login attempts,auth,0.141
+NT-2,1,T-1201,Revenue chart shows blank instead of bars,render,0.6002
+NT-2,2,T-1002,SSO login redirects to blank page,auth,0.2149
+NT-2,3,T-1404,Exported numbers don't match dashboard totals,export,0.2128
+NT-3,1,T-1303,Charged twice for the same billing cycle,billing,0.7179
+NT-3,2,T-1302,Unable to update credit card on file,billing,0.1291
+NT-3,3,T-1305,Annual plan discount not applied at checkout,billing,0.0818
+NT-4,1,T-1105,Integration with HubSpot throwing authentication error,sync,0.4002
+NT-4,2,T-1102,Sync job stuck at 'in progress' for 2 days,sync,0.2084
+NT-4,3,T-1101,Salesforce data not syncing into dashboard,sync,0.1717

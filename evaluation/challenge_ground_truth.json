@@ -1,0 +1,43 @@
+
+{
+  "CT-1": {
+    "relevant_ids": ["T-1303"],
+    "resolution_ids": ["T-1303"]
+  },
+  "CT-2": {
+    "relevant_ids": ["T-1003"],
+    "resolution_ids": ["T-1003"]
+  },
+  "CT-3": {
+    "relevant_ids": ["T-1201"],
+    "resolution_ids": ["T-1201"]
+  },
+  "CT-4": {
+    "relevant_ids": ["T-1502"],
+    "resolution_ids": ["T-1502"]
+  },
+  "CT-5": {
+    "relevant_ids": ["T-1702"],
+    "resolution_ids": ["T-1702"]
+  },
+  "CT-6": {
+    "relevant_ids": ["T-1402"],
+    "resolution_ids": ["T-1402"]
+  },
+  "CT-7": {
+    "relevant_ids": [],
+    "resolution_ids": []
+  },
+  "CT-8": {
+    "relevant_ids": [],
+    "resolution_ids": []
+  },
+  "CT-9": {
+    "relevant_ids": [],
+    "resolution_ids": []
+  },
+  "CT-10": {
+    "relevant_ids": ["T-1202"],
+    "resolution_ids": ["T-1202"]
+  }
+}

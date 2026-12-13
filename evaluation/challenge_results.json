@@ -1,0 +1,58 @@
+{
+    "historical_ticket_count": 40,
+    "incoming_ticket_count": 10,
+    "repeats_per_query": 20,
+    "retrieval_metrics": [
+        {
+            "algorithm": "TF-IDF",
+            "evaluated_queries": 7,
+            "hit_at_1": 0.7142857142857143,
+            "hit_at_3": 0.8571428571428571,
+            "mrr_at_3": 0.7857142857142857,
+            "precision_at_3": 0.2857142857142857,
+            "mean_latency_ms": 0.25958403001368424,
+            "p95_latency_ms": 0.28026190025229875
+        },
+        {
+            "algorithm": "BM25",
+            "evaluated_queries": 7,
+            "hit_at_1": 0.7142857142857143,
+            "hit_at_3": 0.8571428571428571,
+            "mrr_at_3": 0.7857142857142857,
+            "precision_at_3": 0.2857142857142857,
+            "mean_latency_ms": 0.0625164099938047,
+            "p95_latency_ms": 0.09113334995163314
+        },
+        {
+            "algorithm": "Semantic",
+            "evaluated_queries": 7,
+            "hit_at_1": 0.8571428571428571,
+            "hit_at_3": 1,
+            "mrr_at_3": 0.9285714285714286,
+            "precision_at_3": 0.3333333333333333,
+            "mean_latency_ms": 2.4351435449852943,
+            "p95_latency_ms": 2.545933999681438
+        },
+        {
+            "algorithm": "Hybrid",
+            "evaluated_queries": 7,
+            "hit_at_1": 0.8571428571428571,
+            "hit_at_3": 1,
+            "mrr_at_3": 0.9047619047619048,
+            "precision_at_3": 0.3333333333333333,
+            "mean_latency_ms": 2.5066412600472177,
+            "p95_latency_ms": 2.618566649744025
+        }
+    ],
+    "policy_metrics": {
+        "total_queries": 10,
+        "correct_presentations": 0,
+        "incorrect_presentations": 0,
+        "correct_abstentions": 3,
+        "incorrect_abstentions": 7,
+        "coverage": 0.0,
+        "abstention_rate": 1.0,
+        "presentation_precision": null,
+        "decision_accuracy": 0.3
+    }
+}

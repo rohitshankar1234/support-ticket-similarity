@@ -1,0 +1,312 @@
+{
+    "algorithm": "Semantic",
+    "query_count": 10,
+    "candidate_scores": [
+        {
+            "query_id": "CT-1",
+            "resolution_ids": [
+                "T-1303"
+            ],
+            "matches": [
+                [
+                    "T-1303",
+                    0.48412007093429565
+                ],
+                [
+                    "T-1304",
+                    0.3840046226978302
+                ],
+                [
+                    "T-1004",
+                    0.3696766197681427
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-2",
+            "resolution_ids": [
+                "T-1003"
+            ],
+            "matches": [
+                [
+                    "T-1003",
+                    0.6577538847923279
+                ],
+                [
+                    "T-1001",
+                    0.3893636167049408
+                ],
+                [
+                    "T-1002",
+                    0.3300780951976776
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-3",
+            "resolution_ids": [
+                "T-1201"
+            ],
+            "matches": [
+                [
+                    "T-1201",
+                    0.7246949672698975
+                ],
+                [
+                    "T-1101",
+                    0.5271236300468445
+                ],
+                [
+                    "T-1404",
+                    0.47535884380340576
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-4",
+            "resolution_ids": [
+                "T-1502"
+            ],
+            "matches": [
+                [
+                    "T-1502",
+                    0.5186255574226379
+                ],
+                [
+                    "T-1705",
+                    0.31929370760917664
+                ],
+                [
+                    "T-1005",
+                    0.30026906728744507
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-5",
+            "resolution_ids": [
+                "T-1702"
+            ],
+            "matches": [
+                [
+                    "T-1703",
+                    0.5423451662063599
+                ],
+                [
+                    "T-1702",
+                    0.5366849303245544
+                ],
+                [
+                    "T-1701",
+                    0.3952939510345459
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-6",
+            "resolution_ids": [
+                "T-1402"
+            ],
+            "matches": [
+                [
+                    "T-1402",
+                    0.6755521893501282
+                ],
+                [
+                    "T-1403",
+                    0.40995973348617554
+                ],
+                [
+                    "T-1603",
+                    0.38769322633743286
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-7",
+            "resolution_ids": [],
+            "matches": [
+                [
+                    "T-1003",
+                    0.3041393458843231
+                ],
+                [
+                    "T-1004",
+                    0.2907283306121826
+                ],
+                [
+                    "T-1105",
+                    0.2772030532360077
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-8",
+            "resolution_ids": [],
+            "matches": [
+                [
+                    "T-1105",
+                    0.49785909056663513
+                ],
+                [
+                    "T-1703",
+                    0.2985953390598297
+                ],
+                [
+                    "T-1701",
+                    0.27543872594833374
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-9",
+            "resolution_ids": [],
+            "matches": [
+                [
+                    "T-1002",
+                    0.2831633687019348
+                ],
+                [
+                    "T-1603",
+                    0.2600395977497101
+                ],
+                [
+                    "T-1703",
+                    0.2512056529521942
+                ]
+            ]
+        },
+        {
+            "query_id": "CT-10",
+            "resolution_ids": [
+                "T-1202"
+            ],
+            "matches": [
+                [
+                    "T-1202",
+                    0.6948246955871582
+                ],
+                [
+                    "T-1503",
+                    0.35515525937080383
+                ],
+                [
+                    "T-1103",
+                    0.2762874662876129
+                ]
+            ]
+        }
+    ],
+    "threshold_metrics": [
+        {
+            "threshold": 0.4,
+            "true_positives": 7,
+            "false_positives": 5,
+            "false_negatives": 0,
+            "precision": 0.5833333333333334,
+            "recall": 1.0,
+            "f1": 0.7368421052631579,
+            "coverage": 0.8,
+            "decision_accuracy": 0.6
+        },
+        {
+            "threshold": 0.45,
+            "true_positives": 7,
+            "false_positives": 4,
+            "false_negatives": 0,
+            "precision": 0.6363636363636364,
+            "recall": 1.0,
+            "f1": 0.7777777777777778,
+            "coverage": 0.8,
+            "decision_accuracy": 0.7
+        },
+        {
+            "threshold": 0.5,
+            "true_positives": 6,
+            "false_positives": 2,
+            "false_negatives": 1,
+            "precision": 0.75,
+            "recall": 0.8571428571428571,
+            "f1": 0.8,
+            "coverage": 0.6,
+            "decision_accuracy": 0.7
+        },
+        {
+            "threshold": 0.55,
+            "true_positives": 4,
+            "false_positives": 0,
+            "false_negatives": 3,
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "f1": 0.7272727272727273,
+            "coverage": 0.4,
+            "decision_accuracy": 0.7
+        },
+        {
+            "threshold": 0.6,
+            "true_positives": 4,
+            "false_positives": 0,
+            "false_negatives": 3,
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "f1": 0.7272727272727273,
+            "coverage": 0.4,
+            "decision_accuracy": 0.7
+        },
+        {
+            "threshold": 0.65,
+            "true_positives": 4,
+            "false_positives": 0,
+            "false_negatives": 3,
+            "precision": 1.0,
+            "recall": 0.5714285714285714,
+            "f1": 0.7272727272727273,
+            "coverage": 0.4,
+            "decision_accuracy": 0.7
+        },
+        {
+            "threshold": 0.7,
+            "true_positives": 1,
+            "false_positives": 0,
+            "false_negatives": 6,
+            "precision": 1.0,
+            "recall": 0.14285714285714285,
+            "f1": 0.25,
+            "coverage": 0.1,
+            "decision_accuracy": 0.4
+        },
+        {
+            "threshold": 0.75,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 7,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.0,
+            "decision_accuracy": 0.3
+        },
+        {
+            "threshold": 0.8,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 7,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.0,
+            "decision_accuracy": 0.3
+        },
+        {
+            "threshold": 0.85,
+            "true_positives": 0,
+            "false_positives": 0,
+            "false_negatives": 7,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "coverage": 0.0,
+            "decision_accuracy": 0.3
+        }
+    ]
+}

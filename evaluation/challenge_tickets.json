@@ -1,0 +1,55 @@
+
+{
+  "new_tickets": [
+    {
+      "ticket_id": "CT-1",
+      "subject": "My bank balance was debited two times",
+      "description": "There are two identical withdrawals for a single membership renewal."
+    },
+    {
+      "ticket_id": "CT-2",
+      "subject": "Verification digits never reach my mobile",
+      "description": "The second step of identity verification cannot be completed because the text message does not arrive."
+    },
+    {
+      "ticket_id": "CT-3",
+      "subject": "Graph is completely empty",
+      "description": "The visualization contains no columns when viewing sales income."
+    },
+    {
+      "ticket_id": "CT-4",
+      "subject": "Former colleague can still access the portal",
+      "description": "A departed employee continues to use an existing authenticated browser session."
+    },
+    {
+      "ticket_id": "CT-5",
+      "subject": "HTTP 429",
+      "description": "Our client receives too many requests responses when repeatedly polling the service."
+    },
+    {
+      "ticket_id": "CT-6",
+      "subject": "Large PDF report never completes",
+      "description": "Generating a lengthy document takes too long and eventually fails."
+    },
+    {
+      "ticket_id": "CT-7",
+      "subject": "Application crashes during fingerprint enrollment",
+      "description": "The mobile biometric registration process terminates unexpectedly."
+    },
+    {
+      "ticket_id": "CT-8",
+      "subject": "Unable to connect to Snowflake",
+      "description": "The warehouse connector reports a certificate validation failure."
+    },
+    {
+      "ticket_id": "CT-9",
+      "subject": "Something is wrong",
+      "description": "The application is not working as expected."
+    },
+    {
+      "ticket_id": "CT-10",
+      "subject": "Widgets are covering one another",
+      "description": "Several visual elements occupy the same screen position and obscure their contents."
+    }
+  ]
+}
